@@ -1,0 +1,14 @@
+show=drun
+width=600
+height=360
+location=center
+columns=1
+lines=5
+allow_images=true
+image_size=25
+allow_markup=true
+insensitive=true
+no_actions=true
+hide_scroll=true
+gtk_dark=true
+prompt=Search...
