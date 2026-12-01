@@ -1,0 +1,58 @@
+@define-color bg #1e1d2f;
+@define-color bga #89dceb;
+@define-color fg #d9e0ee;
+@define-color sel #1e1e2e;
+
+* {
+  font-family: "JetBrainsMono Nerd Font Mono";
+  font-size: 10pt;
+}
+
+window {
+  background-color: @bg;
+  color: @fg;
+  border: 2px solid @bga;
+  border-radius: 10px;
+}
+
+#outer-box {
+  background-color: @bg;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+#scroll {
+  background-color: @bg;
+  border: none;
+  margin: 0px;
+}
+
+#inner-box {
+  background-color: @bg;
+}
+
+#entry {
+  background-color: @bg;
+  color: @fg;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 7px 0px;
+}
+
+#text {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 20pt;
+  color: inherit;
+  margin: 0px;
+}
+
+#entry:selected {
+  background-color: @bga;
+  color: @sel;
+  border-radius: 10px;
+  outline: none;
+}
+
+#entry:selected #text {
+  color: @sel;
+}
