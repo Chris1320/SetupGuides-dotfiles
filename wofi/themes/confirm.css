@@ -1,0 +1,76 @@
+@define-color bg #1e1d2f;
+@define-color bga #89dceb;
+@define-color fg #d9e0ee;
+@define-color bdr #96cdfb;
+@define-color sel #1e1e2e;
+@define-color img #fae3b0;
+
+* {
+  font-family: "JetBrainsMono Nerd Font Mono";
+  font-size: 10pt;
+}
+
+window {
+  background-color: @bg;
+  color: @fg;
+  border: 2px solid @bdr;
+  border-radius: 10px;
+}
+
+#outer-box {
+  background-color: @bg;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+#input {
+  background-color: @bg;
+  color: @fg;
+  border: none;
+  border-bottom: 2px solid @bdr;
+  border-radius: 10px;
+  padding: 8px;
+  margin-bottom: 15px;
+  box-shadow: none;
+}
+
+#input image {
+  color: @img;
+  margin-right: 8px;
+}
+
+#scroll {
+  background-color: @bg;
+  border: none;
+  margin: 0px;
+}
+
+#inner-box {
+  background-color: @bg;
+}
+
+#entry {
+  background-color: @bga;
+  color: @sel;
+  border-radius: 10px;
+  padding: 8px;
+  margin: 0px 7px;
+}
+
+#text {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 13pt;
+  color: inherit;
+  margin: 2px 0px 0px 0px;
+}
+
+#entry:selected {
+  background-color: @img;
+  color: @bg;
+  border-radius: 10px;
+  outline: none;
+}
+
+#entry:selected #text {
+  color: @bg;
+}
